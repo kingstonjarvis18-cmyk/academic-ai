@@ -1,0 +1,6 @@
+{
+  "name": "Academic Hub AI",
+  "description": "Your AI Partner for Study, Learning & Research. An intelligent educational study assistant with local IndexedDB persistence, adaptive academic levels, subjects, and secure AI processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
